@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:30:49Z",
+ "generated": "2026-12-02T06:14:47Z",
  "latest": {
   "pravo-karelia|russia/karelia/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1399,
     "source_in_scope": 1399
    },
-   "check_id": "ru-pravo-karelia-20261201T053207Z",
+   "check_id": "ru-pravo-karelia-20261202T053144Z",
    "commits": null,
    "corpus": "russia/karelia/acts",
    "error": null,
-   "finished": "2026-12-01T05:32:47Z",
+   "finished": "2026-12-02T05:32:22Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region10: 1399 law-type documents listed (every page read); 1399 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1399 law-type documents in block region10; newest published 2026-11-25",
    "source": "pravo-karelia",
-   "started": "2026-12-01T05:32:07Z",
+   "started": "2026-12-02T05:31:44Z",
    "unexplained": 0,
    "update": {
     "parts": []
