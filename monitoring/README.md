@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Karelia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:05 UTC, Republic of Karelia: Official Internet Portal of Legal Information (region10): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:09 UTC, Republic of Karelia: Official Internet Portal of Legal Information (region10): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:09](checks/2026-12.md#ru-pravo-karelia-20261226t210952z) | pravo-karelia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:04](checks/2026-12.md#ru-pravo-karelia-20261223t080454z) | pravo-karelia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:10](checks/2026-12.md#ru-pravo-karelia-20261223t051059z) | pravo-karelia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:05](checks/2026-12.md#ru-pravo-karelia-20261222t150502z) | pravo-karelia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:05](checks/2026-12.md#ru-pravo-karelia-20261222t140503z) | pravo-karelia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:04](checks/2026-12.md#ru-pravo-karelia-20261222t130449z) | pravo-karelia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:27](checks/2026-11.md#ru-pravo-karelia-20261129t052753z) | pravo-karelia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:34](checks/2026-11.md#ru-pravo-karelia-20261128t053454z) | pravo-karelia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:25](checks/2026-11.md#ru-pravo-karelia-20261127t052558z) | pravo-karelia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:30](checks/2026-11.md#ru-pravo-karelia-20261126t053025z) | pravo-karelia | 10 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-karelia-law/compare/6da7025e6e4e...b45d7d473b98) |
-| [2026-11-25 05:34](checks/2026-11.md#ru-pravo-karelia-20261125t053414z) | pravo-karelia | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 13:44](checks/2026-11.md#ru-pravo-karelia-20261124t134457z) | pravo-karelia | 10 | 15 | 0 | 0 | 0 (0) | changes found | [5](https://github.com/lexifina/russia-karelia-law/compare/8f4c0decdd3f...7e3522d9beda) |
 
 ## Check it yourself
 
